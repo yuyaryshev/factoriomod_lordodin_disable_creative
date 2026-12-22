@@ -1,0 +1,13 @@
+{
+  "name": "lordodin_disable_creative",
+  "version": "2.1.0",
+  "title": "Disable Sandbox (Creative)",
+  "author": "TheLordOdin",
+  "homepage": "https://github.com/yuyaryshev/factoriomod_lordodin_disable_creative",
+  "factorio_version": "2.1",
+  "description": "Help kids learn to build production lines instead of unlocking everything at once. Pause Sandbox, limit cheats and the map editor, and control Blueprint Sandboxes per player. Designed for family agreements, not tamper protection: players can bypass it or remove the mod.",
+  "dependencies": [
+    "base >= 2.1.0",
+    "? blueprint-sandboxes >= 3.3.0"
+  ]
+}
